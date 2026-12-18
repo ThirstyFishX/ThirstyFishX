@@ -52,16 +52,6 @@ I'm an expert in **vibe coding**: I work with AI to go from idea to working game
 
 <br/>
 
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ThirstyFishX&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=12" alt="trophies" />
-
-</div>
-
-<br/>
-
 ## 🐍 Contribution Snake
 
 <div align="center">
