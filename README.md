@@ -46,12 +46,11 @@ When I'm not building, I'm probably in Path of Exile 2, rebuilding my character 
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ThirstyFishX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7c3aed" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThirstyFishX&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="languages" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/activity.svg" width="100%" alt="5K+ contributions, building since 2020" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=ThirstyFishX&theme=tokyonight&hide_border=true&background=0D1117&ring=7c3aed&fire=A78BFA&currStreakLabel=A78BFA" alt="streak" />
+<img src="https://streak-stats.demolab.com?user=ThirstyFishX&background=160%2C0f0c29%2C24243e&stroke=302b63&ring=f5c542&fire=f5c542&currStreakNum=fff6c8&sideNums=ffe98a&currStreakLabel=f5c542&sideLabels=cdbbff&dates=9b8bd1&border_radius=18&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
@@ -61,7 +60,7 @@ When I'm not building, I'm probably in Path of Exile 2, rebuilding my character 
   <img alt="contribution snake" src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
 </picture>
 
-<br/>
+<br/><br/>
 
 <img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 
