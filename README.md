@@ -1,71 +1,68 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=ThirstyFish&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Developer%20%E2%80%A2%20Vibe%20Coder&descAlignY=60&descSize=22" width="100%" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/hero.svg" alt="ThirstyFish - Game Developer and Vibe Coder" width="100%" />
 
-<a href="https://github.com/ThirstyFishX">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=I+build+games+%F0%9F%8E%AE;Vibe+coding+is+my+superpower+%E2%9A%A1;Always+shipping+something+new+%F0%9F%94%A5" alt="Typing SVG" />
-</a>
-
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=ThirstyFishX&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="views" />
 <img src="https://img.shields.io/github/followers/ThirstyFishX?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="followers" />
 <img src="https://img.shields.io/github/stars/ThirstyFishX?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="stars" />
 
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/discord.svg" alt="Discord: thirstyfish.u_u" width="620" />
+
 </div>
 
 <br/>
 
-## 👋 About Me
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
 
-I'm a **game developer** who builds fast, ships often, and loves turning ideas into playable things.
-I'm an expert in **vibe coding**: I work with AI to go from idea to working game in record time.
+## About me
 
-- 🎮 I build games and the tools around them
-- ⚡ I move fast: prototype today, playable tomorrow
-- 🌙 Fueled by Path of Exile, late nights and strong tea
+Hey, I'm Salih. I make games.
 
-<br/>
+Mostly the kind I'd want to play myself: loot, builds, big numbers, and a loop that's hard to put down. A lot of what I make comes from Metin2, and right now I'm working on browser games and prototypes.
 
-## 🛠️ Tech Stack
+I build with AI, and I don't hide it. I decide what the game is, how it feels and what gets cut. The AI helps me write code faster than I could alone. Then I play it, break it and fix it again.
+
+When I'm not building, I'm probably in Path of Exile 2, rebuilding my character for the hundredth time.
+
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
+
+## What I use
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,react,python,cs,unity,git,github,vscode,discord&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,python,git,github,vscode,discord&theme=dark" alt="tools" />
 
 </div>
 
 <br/>
 
-## 📊 GitHub Stats
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
+
+## Activity
 
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=ThirstyFishX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=7c3aed" alt="stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThirstyFishX&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="languages" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=ThirstyFishX&theme=tokyonight&hide_border=true&background=0D1117&ring=7c3aed&fire=A78BFA&currStreakLabel=A78BFA" alt="streak" />
 
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
 </picture>
 
-<br/><br/>
+<br/>
 
-<sub>Game dev · Vibe coder · Always shipping something</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 
 </div>
