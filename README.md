@@ -1,22 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/hero.svg" alt="ThirstyFish - Game Developer and Vibe Coder" width="100%" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/hero.svg" alt="ThirstyFish" width="100%" />
 
-<br/><br/>
+<p>
+<img src="https://komarev.com/ghpvc/?username=ThirstyFishX&label=Profile+views&color=8b5cf6&style=for-the-badge" alt="views" />
+<a href="https://github.com/ThirstyFishX?tab=followers"><img src="https://img.shields.io/github/followers/ThirstyFishX?style=for-the-badge&color=22d3ee&labelColor=0e1118" alt="followers" /></a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=ThirstyFishX&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="views" />
-<img src="https://img.shields.io/github/followers/ThirstyFishX?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="followers" />
-<img src="https://img.shields.io/github/stars/ThirstyFishX?style=for-the-badge&logo=github&color=302b63&labelColor=0f0c29" alt="stars" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/discord.svg" alt="Discord: thirstyfish.u_u" width="620" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/dashboard.svg" alt="dashboard" width="100%" />
 
 </div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
 
 ## About me
 
@@ -28,40 +21,10 @@ I build with AI, and I don't hide it. I decide what the game is, how it feels an
 
 When I'm not building, I'm probably in Path of Exile 2, rebuilding my character for the hundredth time.
 
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
-
-## What I use
-
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,nodejs,python,git,github,vscode,discord&theme=dark" alt="tools" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/game.svg" alt="snake game" width="100%" />
 
-</div>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/divider.svg" width="100%" alt="" />
-
-## Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/activity.svg" width="100%" alt="5K+ contributions, building since 2020" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=ThirstyFishX&background=160%2C0f0c29%2C24243e&stroke=302b63&ring=f5c542&fire=f5c542&currStreakNum=fff6c8&sideNums=ffe98a&currStreakLabel=f5c542&sideLabels=cdbbff&dates=9b8bd1&border_radius=18&hide_border=true" alt="GitHub streak" />
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/output/github-snake-dark.svg" />
-</picture>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+<img src="https://raw.githubusercontent.com/ThirstyFishX/ThirstyFishX/main/assets/footer.svg" width="100%" alt="" />
 
 </div>
